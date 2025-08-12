@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WasilAhmad- Web Developer|Competitive Programmer|JAVA|ML Enthusiast</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+
+      <!-- Dynamically Loading the sidebar.html file in the componets folder here -->
+      <div id="sidebar-container"></div>
+
+      <script>
+      fetch("Components/sidebar.html")
+          .then(response => response.text())
+          .then(data => {
+          document.getElementById("sidebar-container").innerHTML = data;
+          });
+      </script>
+
+        
+    <div class="main">
+        <div class="hamburger">
+            <img class="ham" src="Images/ham.jpeg" alt="" width="23">
+            <img class="cross" src="Images/cross.png" alt="" width="23">
+            </div>
+        <div class="blogContainer">
+          <br><br>
+            <h1>Blog by Wasil- the legend </h1>
+            <div class="blogItem">
+              <h2>Learn JavaScript- in fun way!</h2>
+              <p>JavaScript is used by almost every website on the internet, so I embarked on a quest to find the best active JavaScript blogs. Each of these sites demonstrates technical expertise, is relatively easy to comprehend, publishes content consistently, and has stood the test of time.
+                <br>
+                During this process, I used a consistent approach to analyze and compare common qualities (or deficiencies) in each blog. I looked at the depth of each blog’s technical content and the usefulness of that content. I read a few posts from start to finish to get a sense of the writing quality and comprehensibility. I looked at how consistently each blog publishes new content, and I did some digging to learn how long each site has been around.</p>
+              <button class="btn-btn-sm">Read More</button>
+            </div>
+            <div class="blogItem">
+                <h2>Learn JAVA Scriplet Programming- in one Go!</h2>
+                <p>A scriptlet is a set of Java programming statements embedded in an HTML page. The statements are distinguished from their surrounding HTML by being placed between <% and %> markers, as the following shows:<br>
+                  <% statement; [statement; …] %><br>
+                  Whitespace is permitted after the <% and before the %>, so the <br>previous scriptlet could also be written as:
+                  <%<br>
+                  statement;<br>
+                  [statement; …]<br>
+                  %><br></p>
+                <button class="btn-btn-sm">Read More</button>  
+            </div>
+              <div class="blogItem">
+                <h2>Learn Data Structure and Algorithm- all in one DS-algo!</h2>
+                <p>In actual to learn data structure and algorithm is not hard… the main reason why we feel it difficult because we are not in habit of learn… if you practice or learn on daily basis… you will be an addict of that…nd you would definitely love it… nd you will be able to solve real life problem… nd solving real life </p>
+                <button class="btn-btn-sm">Read More</button>
+            </div>
+              <div class="blogItem">
+                <h2>Learn mySQL - Easy to Advance Queries!</h2>
+                <p>MySQL is an open-source relational database management system with support for Structured Query Language (SQL). It helps in the development of a wide range of web-based applications and online content. MySQL runs on all OS platforms like Linux/UNIX, macOS, Windows and is an important component of the LAMP stack.</p>
+                <button class="btn-btn-sm">Read More</button>  
+            </div>
+              <div class="blogItem">
+                <h2>Learn HTML -- CSS -- JavaScript - all through one project implementation!</h2>
+                <p>As a web developer, the three main languages we use to build websites are HTML, CSS, and JavaScript. JavaScript is the programming language, we use HTML to structure the site, and we use CSS to design and layout the web page. These days, CSS has become more than just a design language, though</p>
+                <button class="btn-btn-sm">Read More</button>  
+            </div>
+              <div class="blogItem">
+                <h2>CG 3D VIEW OF A HOUSE- implementation of OpenGL API's!</h2>
+                <p>A Computer Graphics project based on the concept of a “3D House”. This project implements the view of a 3D House both inside and outside of the house. There are 5 components that are placed inside the house they are a fan, sofa, tv, a table, and a teapot placed on the table. The outside of the house has trees and a system made for collecting rainwater(rainwater harvesting). The house is surrounded by a compound wall. The APIs that are used in implementing these components are glutSolidCube(), glutSolidTeapot(), glutSoildCone()… etc An animation has been implemented which shows the rotation of the fan inside the house. Lighting has been implemented by the inbuilt OPENGL lighting functions.</p>
+                <button class="btn-btn-sm">Read More</button>  
+            </div>
+    </div>
+</div>
+</div>
+<script src="script.js"></script>
+
+<div id="footer-container"></div>
+
+    <script>
+    fetch("Components/footer.html")
+        .then(response => response.text())
+        .then(data => {
+        document.getElementById("footer-container").innerHTML = data;
+        });
+    </script>
+    
+</body>
+</html>

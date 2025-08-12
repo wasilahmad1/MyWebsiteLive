@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wasil Ahmad: Web Developer|Competitive Programmer|JAVA|ML Enthusiast</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+
+        <div id="sidebar-container"></div>
+
+        <script>
+        fetch("Components/sidebar.html")
+            .then(response => response.text())
+            .then(data => {
+            document.getElementById("sidebar-container").innerHTML = data;
+            });
+        </script>
+        
+    <div class="main">
+        <div class="hamburger">
+            <img class="ham" src="Images/ham.jpeg" alt="Image Not found" width="23">
+            <img class="cross" src="Images/cross.png" alt="" width="23">
+            </div>
+        <div class="intro"><br><br><br>
+                <h2>About me</h2>
+                <p>My name is <bold>Wasil Ahmad</bold>. I hail from Jamshedpur. However, I presently put up in Bengaluru<br>
+                    <br>
+                    My latest educational qualification is a full time B.Tech in <em>Software Engineering from SIR MVIT that will complete in Jul-2026. My GPA out of 10 is 8.57. .</em><br>
+                    <br>
+                    My degree in Computer Science has helped me develop all the requisite skills for the industry. Lately, I am trying to develop a habit of reading. I try to read the newspaper or any type of book or magazine I can lay my hands on.<br>
+                    <br>
+
+                    <br>
+                    <em> When it comes to my project work exposure, I have learned like HTML, CSS, Javacript,SpringBoot, Java, C++,MySQL, Working with Postman to work on project MyWebsiteLive.</em><br>
+                    <br>
+                    When it comes to schooling, I secured 80.80% in my XIIth CBSE in 2022 . In Xth CISCE(ICSE) Board, I got 85.40%. My schooling as well as college years have had an immense contribution in modelling me as a wholesome individual. All through my academic years, I got many opportunities to contribute to projects and activities, as well as excel in them. My institutions have taught me that passion is the key to learning. Gradually I am also trying to polish my skills further so that I can contribute meaningfully within a team at a respected company like yours.<br>
+                    <br>
+                    To add that I am skilled in Java, C, Data Structures, Database Management System, Python, MySQL, HTML, Javascript, CSS, and System Software. I can read, write and speak in Urdu as well as read & write in Arabic.<br>
+                    <br>
+                    I would also like to add that I am a quick learner and believe in learning from my past mistakes as this is a virtue that can take me ahead in my life and career.<br>
+                    <br>
+                    <br>
+                    
+                    </p><br><br><br><br>
+                <h2>My Skills</h2>
+                <div class="skillcontainer">
+                    <div class="skillItem">HTML&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill hundered"></div></div><br>
+                    <div class="skillItem">CSS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill fifty"></div></div><br>
+                    <div class="skillItem">JavaScript&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill fifty"></div></div><br>
+                    <div class="skillItem">JAVA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill hundered"></div></div><br>
+                    <div class="skillItem">C&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill fifty"></div></div><br>
+                    <div class="skillItem">Data Structures:<div class="skill hundered"></div></div><br>
+                    <div class="skillItem">Algorithm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill fifty"></div></div><br>
+                    <div class="skillItem">c++&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill t5"></div></div><br>
+                    <div class="skillItem">Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill t5"></div></div><br>
+                    <div class="skillItem">J2EE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill t5"></div></div><br>
+                    <div class="skillItem">mySQL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill hundered"></div></div><br>
+                    <div class="skillItem">Web Development&nbsp;&nbsp;&nbsp;:<div class="skill fifty"></div></div><br>
+                    <div class="skillItem">Java SpringBoot&nbsp;&nbsp;&nbsp;:<div class="skill fifty"></div></div><br>
+                    <div class="skillItem">React JS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:<div class="skill t5"></div></div><br>
+                    
+               </div>
+               <!-- TODO: Create gallery for my projects -->
+               
+            </div>
+    </div>
+</div>
+<script src="script.js"></script>
+
+<div id="footer-container"></div>
+
+    <script>
+    fetch("Components/footer.html")
+        .then(response => response.text())
+        .then(data => {
+        document.getElementById("footer-container").innerHTML = data;
+        });
+    </script>
+</body>
+</html>

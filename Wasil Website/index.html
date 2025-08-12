@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wasil Ahmad-</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+
+    <div id="sidebar-container"></div>
+    <script>
+    fetch("Components/sidebar.html")
+        .then(response => response.text())
+        .then(data => {
+        document.getElementById("sidebar-container").innerHTML = data;
+        });
+    </script>
+       
+    <div class="main">
+        <div class="hamburger">
+            <img class="ham" src="Images/ham.jpeg" alt="" width="23">
+            <img class="cross" src="Images/cross.png" alt="" width="23">
+            </div>
+        <div class="infoContainer">
+            <div class="devInfo">
+                <div class="hello">Hi, I'm</div>
+                <div class="name">Wasil Ahmad</div>
+                <div class="about">Web Developer|Competitive Programmer|JAVA|ML Enthusiast</div>
+                <div class="moreabout">
+                    Passionate about building scalable applications and solving complex problems.
+                    I thrive on writing efficient code, exploring new technologies, and continuously improving my skills.
+                    I actively practice on GeeksforGeeks and LeetCode to sharpen my problem-solving abilities.
+                </div>
+                <div class="buttons">
+                    <a href="/Wasil Ahmad - Resume.pdf" target="_blank">
+                        <button class="btn">Download CV</button>
+                    </a>
+                    <a href="/contact.html">
+                        <button class="btn">Contact Me</button>
+                    </a>
+                </div>
+            </div>
+            <div class="devPic">
+                <img src="Images/wasil.jpeg" alt="Wasil Ahmad">
+            </div>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+
+
+  <div id="footer-container"></div>
+
+    <script>
+    fetch("Components/footer.html")
+        .then(response => response.text())
+        .then(data => {
+        document.getElementById("footer-container").innerHTML = data;
+        });
+    </script>
+
+</body>
+</html>

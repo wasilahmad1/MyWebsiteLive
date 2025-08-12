@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-Stack Cloud Native Developer | Competitive Programmer | Problem Solver | ML Enthusiast</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Dynamically Loading the sidebar.html file in the componets folder here -->
+        <div id="sidebar-container"></div>
+
+        <script>
+        fetch("Components/sidebar.html")
+            .then(response => response.text())
+            .then(data => {
+            document.getElementById("sidebar-container").innerHTML = data;
+            });
+        </script>
+        
+    <div class="main">
+        <div class="hamburger">
+            <img class="ham" src="Images/ham.jpeg" alt="" width="23">
+            <img class="cross" src="Images/cross.png" alt="" width="23">
+        </div>
+        <div class="infoContainer">
+            <div class="projects">
+                <h1 style="color: blue;">Projects</h1><br>
+                <div>
+                    <h3 style="color: rgb(73, 73, 240);">STUDENT RESULT ANALYSIS DATABASE</h3>
+                    <h4>Nov 2024</h4>
+                    <p>This Project allow end user to perform the insert, update ,delete and view the content of data base.In this project HTML, CSS is used for creating the GUI page, mySQL as the database part and php is used for connection of front end and back end.</p>
+                    <div class="devPic"><img src="Images/sradatabase.png" alt="WasilAhmad"></div>
+                </div><br><br>
+                <div>
+                    <h3 style="color: rgb(87, 87, 246);">TIC TAC TOE GAME</h3>
+                    <h4>Jul 2024</h4>
+                    <p>Tic Tac Toe is a simple game that involve 2 player at a time. In the development of this project the Concept of JButton class is used to create a labeled button and result in some action when the button is pushed. and JToggle Button is used.</p>
+                    <div class="devPic"><img src="Images/Tic-tac1.png" alt="Tic-Tac Toe Game"></div>
+                    <div class="devPic"><img src="Images/Tic-tac2.png" alt="Tic-Tac Toe Game"></div>
+                </div><br><br><br>
+                <div>
+                    <h3 style="color: rgb(92, 92, 232);">MyWebsiteLive</h3>
+                    <h5>May 2025</h5>
+                    <p>A responsive and interactive web project built with HTML, CSS, and JavaScript, showcasing my skills in design, functionality, and user experience.</p>
+                    <div class="devPic">
+                        <img src="Images/pic1.jpg" alt="MyWebsiteLive">
+                        <img src="Images/pic2.jpg" alt="MyWebsiteLive">
+                        <img src="Images/pic3.jpg" alt="MyWebsiteLive">
+                    
+
+                    </div>
+                    
+                    
+                </div><br><br><br>
+                
+               
+           </div>
+            <!-- <div class="devPic"><img src="dev.jpeg" alt="WasilAhmad"></div> -->
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+
+<div id="footer-container"></div>
+
+    <script>
+    fetch("Components/footer.html")
+        .then(response => response.text())
+        .then(data => {
+        document.getElementById("footer-container").innerHTML = data;
+        });
+    </script>
+    
+</body>
+</html>
